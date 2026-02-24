@@ -1,20 +1,11 @@
 {
-  "dependencies": {
-    "bcryptjs": "^2.4.2",
-    "cookie-parser": "^1.4.7",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.10.1"
-  },
   "name": "realtime-chat-app",
   "version": "1.0.0",
+  "description": "My first project",
   "main": "index.js",
-  "devDependencies": {},
   "scripts": {
-    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
-    "start": "npm run start --prefix backend"
-  },
+    "build": " npm install --prefix backend1 && npm install --prefix frontend1 && npm run build --prefix frontend1 ",
+    "start": " npm run start --prefix backend1 " },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/vishalp157/live-chat-application.git"
@@ -25,6 +16,5 @@
   "bugs": {
     "url": "https://github.com/vishalp157/live-chat-application/issues"
   },
-  "homepage": "https://github.com/vishalp157/live-chat-application#readme",
-  "description": ""
+  "homepage": "https://github.com/vishalp157/live-chat-application#readme"
 }
